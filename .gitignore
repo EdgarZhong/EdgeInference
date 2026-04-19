@@ -1,0 +1,29 @@
+# Python 运行缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境与本地解释器目录
+.venv/
+venv/
+.python-version
+
+# Qt / IDE / 系统临时文件
+.idea/
+.vscode/
+*.log
+Thumbs.db
+Desktop.ini
+
+# 演示输出与中间产物
+outputs/
+tmp/
+assets/samples/*
+!assets/samples/.gitkeep
+assets/samples_curated/*
+!assets/samples_curated/.gitkeep
+
+# 归档目录明确不纳入版本控制
+.archive/
+test-img/

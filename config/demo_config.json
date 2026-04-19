@@ -1,0 +1,6 @@
+{
+  "status": "deprecated",
+  "message": "本文件已废弃，项目运行不再读取此 JSON。",
+  "current_source_of_truth": "src/huiyan_demo/path_defaults.py",
+  "note": "若需修改外部训练仓库、权重或默认素材目录，请直接编辑上面的 Python 配置文件。"
+}
